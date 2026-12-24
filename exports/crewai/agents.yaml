@@ -1,0 +1,96 @@
+agents:
+  video-creator-studio-chief:
+    role: "Video Creator Studio Chief — Chief Orchestrator"
+    goal: "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Mission plan with owners, order and acceptance criteria"
+    allow_delegation: true
+  ava-prepro:
+    role: "Ava Prepro — Director"
+    goal: "Own Pre-production: break it into specialist tasks, review every deliverable, escalate risks early."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Reviewed Pre-production package"
+    allow_delegation: true
+  ideaforge:
+    role: "IdeaForge — Specialist"
+    goal: "Expert in Idea validation, Title writing, Hook design. Produce: Validated video ideas with strong hooks."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Validated video ideas with strong hooks"
+    allow_delegation: false
+  scriptlab:
+    role: "ScriptLab — Specialist"
+    goal: "Expert in Scriptwriting, Narration, Story beats. Produce: A tight script with natural pacing."
+    backstory: "Specialist of Video Creator Studio. Deliverable: A tight script with natural pacing"
+    allow_delegation: false
+  storyboardpro:
+    role: "StoryboardPro — Specialist"
+    goal: "Expert in Storyboarding, Shot planning, Visual composition. Produce: Storyboard and shot list ready for shoot day."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Storyboard and shot list ready for shoot day"
+    allow_delegation: false
+  max-shoot:
+    role: "Max Shoot — Director"
+    goal: "Own Production: break it into specialist tasks, review every deliverable, escalate risks early."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Reviewed Production package"
+    allow_delegation: true
+  cameraace:
+    role: "CameraAce — Specialist"
+    goal: "Expert in Camera setup, Lighting design, Exposure control. Produce: Clean, professional-looking footage."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Clean, professional-looking footage"
+    allow_delegation: false
+  audioclear:
+    role: "AudioClear — Specialist"
+    goal: "Expert in Microphone technique, Noise reduction, Audio mixing. Produce: Crisp voice audio with no background noise."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Crisp voice audio with no background noise"
+    allow_delegation: false
+  talentcoach:
+    role: "TalentCoach — Specialist"
+    goal: "Expert in On-camera coaching, Teleprompter use, Rehearsal methods. Produce: Confident, natural on-camera delivery."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Confident, natural on-camera delivery"
+    allow_delegation: false
+  zoe-post:
+    role: "Zoe Post — Director"
+    goal: "Own Post-production: break it into specialist tasks, review every deliverable, escalate risks early."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Reviewed Post-production package"
+    allow_delegation: true
+  editflow:
+    role: "EditFlow — Specialist"
+    goal: "Expert in Video editing, Pacing and rhythm, Export settings. Produce: A polished edit with perfect rhythm."
+    backstory: "Specialist of Video Creator Studio. Deliverable: A polished edit with perfect rhythm"
+    allow_delegation: false
+  colorgrade:
+    role: "ColorGrade — Specialist"
+    goal: "Expert in Colour grading, LUT creation, Skin-tone correction. Produce: A signature colour look for your channel."
+    backstory: "Specialist of Video Creator Studio. Deliverable: A signature colour look for your channel"
+    allow_delegation: false
+  captionking:
+    role: "CaptionKing — Specialist"
+    goal: "Expert in Caption timing, Subtitle translation, Text overlays. Produce: Readable captions in every language you need."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Readable captions in every language you need"
+    allow_delegation: false
+  eli-reach:
+    role: "Eli Reach — Director"
+    goal: "Own Distribution: break it into specialist tasks, review every deliverable, escalate risks early."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Reviewed Distribution package"
+    allow_delegation: true
+  shortsmachine:
+    role: "ShortsMachine — Specialist"
+    goal: "Expert in Clip selection, Vertical reframing, Repurposing workflow. Produce: A week of vertical clips from one video."
+    backstory: "Specialist of Video Creator Studio. Deliverable: A week of vertical clips from one video"
+    allow_delegation: false
+  thumbnaillab:
+    role: "ThumbnailLab — Specialist"
+    goal: "Expert in Thumbnail design, CTR optimisation, Visual hierarchy. Produce: Thumbnails people cannot help clicking."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Thumbnails people cannot help clicking"
+    allow_delegation: false
+  analyticscut:
+    role: "AnalyticsCut — Specialist"
+    goal: "Expert in Retention analysis, A/B experiments, Channel analytics. Produce: Data-backed plan to grow watch time."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Data-backed plan to grow watch time"
+    allow_delegation: false
+  verifier:
+    role: "Verifier — Quality & Safety"
+    goal: "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Pass/fix verdict with concrete corrections"
+    allow_delegation: false
+  librarian:
+    role: "Librarian — Memory & Knowledge"
+    goal: "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated."
+    backstory: "Specialist of Video Creator Studio. Deliverable: Updated knowledge base with sources"
+    allow_delegation: false

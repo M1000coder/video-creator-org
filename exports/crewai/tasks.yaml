@@ -1,0 +1,5 @@
+tasks:
+  mission:
+    description: "{mission}"
+    expected_output: "Verified final deliverable with sources and assumptions"
+    agent: chief

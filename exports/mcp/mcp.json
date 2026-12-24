@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "video-creator-org": {
+      "command": "node",
+      "args": [
+        "exports/mcp/server.mjs"
+      ]
+    }
+  }
+}

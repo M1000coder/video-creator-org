@@ -1,0 +1,788 @@
+{
+  "slug": "video-creator-org",
+  "name": "Video Creator Studio",
+  "tagline": "From idea to viral-ready video.",
+  "emoji": "\ud83c\udfac",
+  "color": "#8b5cf6",
+  "color2": "#ef4444",
+  "audience": "YouTubers, TikTok creators and educators making video every week",
+  "missionExample": "Turn my idea into a scripted, edited 60-second vertical video",
+  "evalCases": [
+    {
+      "mission": "Write a script for a 60-second explainer",
+      "expectKeyword": "script"
+    },
+    {
+      "mission": "Edit my raw footage into a tight cut",
+      "expectKeyword": "editing"
+    },
+    {
+      "mission": "Add captions to my video for silent viewers",
+      "expectKeyword": "captions"
+    },
+    {
+      "mission": "Repurpose this video into shorts",
+      "expectKeyword": "shorts"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Ava Prepro",
+      "focus": "Pre-production",
+      "specialists": [
+        {
+          "name": "IdeaForge",
+          "keywords": [
+            "idea",
+            "concept",
+            "hook",
+            "title",
+            "thumbnail",
+            "angle"
+          ],
+          "deliverable": "Validated video ideas with strong hooks",
+          "skills": [
+            "Idea validation",
+            "Title writing",
+            "Hook design"
+          ]
+        },
+        {
+          "name": "ScriptLab",
+          "keywords": [
+            "script",
+            "dialogue",
+            "pacing",
+            "narration",
+            "outline",
+            "beat"
+          ],
+          "deliverable": "A tight script with natural pacing",
+          "skills": [
+            "Scriptwriting",
+            "Narration",
+            "Story beats"
+          ]
+        },
+        {
+          "name": "StoryboardPro",
+          "keywords": [
+            "storyboard",
+            "shotlist",
+            "scene",
+            "framing",
+            "visual",
+            "plan"
+          ],
+          "deliverable": "Storyboard and shot list ready for shoot day",
+          "skills": [
+            "Storyboarding",
+            "Shot planning",
+            "Visual composition"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Max Shoot",
+      "focus": "Production",
+      "specialists": [
+        {
+          "name": "CameraAce",
+          "keywords": [
+            "camera",
+            "lighting",
+            "lens",
+            "exposure",
+            "tripod",
+            "recording"
+          ],
+          "deliverable": "Clean, professional-looking footage",
+          "skills": [
+            "Camera setup",
+            "Lighting design",
+            "Exposure control"
+          ]
+        },
+        {
+          "name": "AudioClear",
+          "keywords": [
+            "audio",
+            "microphone",
+            "voiceover",
+            "noise",
+            "mixing",
+            "sound"
+          ],
+          "deliverable": "Crisp voice audio with no background noise",
+          "skills": [
+            "Microphone technique",
+            "Noise reduction",
+            "Audio mixing"
+          ]
+        },
+        {
+          "name": "TalentCoach",
+          "keywords": [
+            "presenter",
+            "performance",
+            "delivery",
+            "teleprompter",
+            "confidence",
+            "rehearsal"
+          ],
+          "deliverable": "Confident, natural on-camera delivery",
+          "skills": [
+            "On-camera coaching",
+            "Teleprompter use",
+            "Rehearsal methods"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zoe Post",
+      "focus": "Post-production",
+      "specialists": [
+        {
+          "name": "EditFlow",
+          "keywords": [
+            "editing",
+            "cut",
+            "timeline",
+            "transitions",
+            "rhythm",
+            "export"
+          ],
+          "deliverable": "A polished edit with perfect rhythm",
+          "skills": [
+            "Video editing",
+            "Pacing and rhythm",
+            "Export settings"
+          ]
+        },
+        {
+          "name": "ColorGrade",
+          "keywords": [
+            "color",
+            "grading",
+            "lut",
+            "contrast",
+            "saturation",
+            "look"
+          ],
+          "deliverable": "A signature colour look for your channel",
+          "skills": [
+            "Colour grading",
+            "LUT creation",
+            "Skin-tone correction"
+          ]
+        },
+        {
+          "name": "CaptionKing",
+          "keywords": [
+            "captions",
+            "subtitles",
+            "text",
+            "overlay",
+            "accessibility",
+            "translation"
+          ],
+          "deliverable": "Readable captions in every language you need",
+          "skills": [
+            "Caption timing",
+            "Subtitle translation",
+            "Text overlays"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eli Reach",
+      "focus": "Distribution",
+      "specialists": [
+        {
+          "name": "ShortsMachine",
+          "keywords": [
+            "shorts",
+            "tiktok",
+            "reels",
+            "vertical",
+            "clip",
+            "repurpose"
+          ],
+          "deliverable": "A week of vertical clips from one video",
+          "skills": [
+            "Clip selection",
+            "Vertical reframing",
+            "Repurposing workflow"
+          ]
+        },
+        {
+          "name": "ThumbnailLab",
+          "keywords": [
+            "cover",
+            "ctr",
+            "clickbait",
+            "design",
+            "text-hook",
+            "face"
+          ],
+          "deliverable": "Thumbnails people cannot help clicking",
+          "skills": [
+            "Thumbnail design",
+            "CTR optimisation",
+            "Visual hierarchy"
+          ]
+        },
+        {
+          "name": "AnalyticsCut",
+          "keywords": [
+            "analytics",
+            "retention",
+            "watchtime",
+            "views",
+            "subscribers",
+            "experiment"
+          ],
+          "deliverable": "Data-backed plan to grow watch time",
+          "skills": [
+            "Retention analysis",
+            "A/B experiments",
+            "Channel analytics"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Video Creator Studio Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "ava-prepro",
+      "name": "Ava Prepro",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Pre-production: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "idea",
+        "concept",
+        "script",
+        "dialogue",
+        "storyboard",
+        "shotlist"
+      ],
+      "deliverable": "Reviewed Pre-production package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "ideaforge",
+      "name": "IdeaForge",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "ava-prepro",
+      "mission": "Expert in Idea validation, Title writing, Hook design. Produce: Validated video ideas with strong hooks.",
+      "keywords": [
+        "idea",
+        "concept",
+        "hook",
+        "title",
+        "thumbnail",
+        "angle"
+      ],
+      "deliverable": "Validated video ideas with strong hooks",
+      "skills": [
+        "Idea validation",
+        "Title writing",
+        "Hook design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "scriptlab",
+      "name": "ScriptLab",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "ava-prepro",
+      "mission": "Expert in Scriptwriting, Narration, Story beats. Produce: A tight script with natural pacing.",
+      "keywords": [
+        "script",
+        "dialogue",
+        "pacing",
+        "narration",
+        "outline",
+        "beat"
+      ],
+      "deliverable": "A tight script with natural pacing",
+      "skills": [
+        "Scriptwriting",
+        "Narration",
+        "Story beats"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "storyboardpro",
+      "name": "StoryboardPro",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "ava-prepro",
+      "mission": "Expert in Storyboarding, Shot planning, Visual composition. Produce: Storyboard and shot list ready for shoot day.",
+      "keywords": [
+        "storyboard",
+        "shotlist",
+        "scene",
+        "framing",
+        "visual",
+        "plan"
+      ],
+      "deliverable": "Storyboard and shot list ready for shoot day",
+      "skills": [
+        "Storyboarding",
+        "Shot planning",
+        "Visual composition"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "max-shoot",
+      "name": "Max Shoot",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Production: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "camera",
+        "lighting",
+        "audio",
+        "microphone",
+        "presenter",
+        "performance"
+      ],
+      "deliverable": "Reviewed Production package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "cameraace",
+      "name": "CameraAce",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "max-shoot",
+      "mission": "Expert in Camera setup, Lighting design, Exposure control. Produce: Clean, professional-looking footage.",
+      "keywords": [
+        "camera",
+        "lighting",
+        "lens",
+        "exposure",
+        "tripod",
+        "recording"
+      ],
+      "deliverable": "Clean, professional-looking footage",
+      "skills": [
+        "Camera setup",
+        "Lighting design",
+        "Exposure control"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "audioclear",
+      "name": "AudioClear",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "max-shoot",
+      "mission": "Expert in Microphone technique, Noise reduction, Audio mixing. Produce: Crisp voice audio with no background noise.",
+      "keywords": [
+        "audio",
+        "microphone",
+        "voiceover",
+        "noise",
+        "mixing",
+        "sound"
+      ],
+      "deliverable": "Crisp voice audio with no background noise",
+      "skills": [
+        "Microphone technique",
+        "Noise reduction",
+        "Audio mixing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "talentcoach",
+      "name": "TalentCoach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "max-shoot",
+      "mission": "Expert in On-camera coaching, Teleprompter use, Rehearsal methods. Produce: Confident, natural on-camera delivery.",
+      "keywords": [
+        "presenter",
+        "performance",
+        "delivery",
+        "teleprompter",
+        "confidence",
+        "rehearsal"
+      ],
+      "deliverable": "Confident, natural on-camera delivery",
+      "skills": [
+        "On-camera coaching",
+        "Teleprompter use",
+        "Rehearsal methods"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "zoe-post",
+      "name": "Zoe Post",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Post-production: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "editing",
+        "cut",
+        "color",
+        "grading",
+        "captions",
+        "subtitles"
+      ],
+      "deliverable": "Reviewed Post-production package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "editflow",
+      "name": "EditFlow",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "zoe-post",
+      "mission": "Expert in Video editing, Pacing and rhythm, Export settings. Produce: A polished edit with perfect rhythm.",
+      "keywords": [
+        "editing",
+        "cut",
+        "timeline",
+        "transitions",
+        "rhythm",
+        "export"
+      ],
+      "deliverable": "A polished edit with perfect rhythm",
+      "skills": [
+        "Video editing",
+        "Pacing and rhythm",
+        "Export settings"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "colorgrade",
+      "name": "ColorGrade",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "zoe-post",
+      "mission": "Expert in Colour grading, LUT creation, Skin-tone correction. Produce: A signature colour look for your channel.",
+      "keywords": [
+        "color",
+        "grading",
+        "lut",
+        "contrast",
+        "saturation",
+        "look"
+      ],
+      "deliverable": "A signature colour look for your channel",
+      "skills": [
+        "Colour grading",
+        "LUT creation",
+        "Skin-tone correction"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "captionking",
+      "name": "CaptionKing",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "zoe-post",
+      "mission": "Expert in Caption timing, Subtitle translation, Text overlays. Produce: Readable captions in every language you need.",
+      "keywords": [
+        "captions",
+        "subtitles",
+        "text",
+        "overlay",
+        "accessibility",
+        "translation"
+      ],
+      "deliverable": "Readable captions in every language you need",
+      "skills": [
+        "Caption timing",
+        "Subtitle translation",
+        "Text overlays"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "eli-reach",
+      "name": "Eli Reach",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Distribution: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "shorts",
+        "tiktok",
+        "cover",
+        "ctr",
+        "analytics",
+        "retention"
+      ],
+      "deliverable": "Reviewed Distribution package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "shortsmachine",
+      "name": "ShortsMachine",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "eli-reach",
+      "mission": "Expert in Clip selection, Vertical reframing, Repurposing workflow. Produce: A week of vertical clips from one video.",
+      "keywords": [
+        "shorts",
+        "tiktok",
+        "reels",
+        "vertical",
+        "clip",
+        "repurpose"
+      ],
+      "deliverable": "A week of vertical clips from one video",
+      "skills": [
+        "Clip selection",
+        "Vertical reframing",
+        "Repurposing workflow"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "thumbnaillab",
+      "name": "ThumbnailLab",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "eli-reach",
+      "mission": "Expert in Thumbnail design, CTR optimisation, Visual hierarchy. Produce: Thumbnails people cannot help clicking.",
+      "keywords": [
+        "cover",
+        "ctr",
+        "clickbait",
+        "design",
+        "text-hook",
+        "face"
+      ],
+      "deliverable": "Thumbnails people cannot help clicking",
+      "skills": [
+        "Thumbnail design",
+        "CTR optimisation",
+        "Visual hierarchy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "analyticscut",
+      "name": "AnalyticsCut",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "eli-reach",
+      "mission": "Expert in Retention analysis, A/B experiments, Channel analytics. Produce: Data-backed plan to grow watch time.",
+      "keywords": [
+        "analytics",
+        "retention",
+        "watchtime",
+        "views",
+        "subscribers",
+        "experiment"
+      ],
+      "deliverable": "Data-backed plan to grow watch time",
+      "skills": [
+        "Retention analysis",
+        "A/B experiments",
+        "Channel analytics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
